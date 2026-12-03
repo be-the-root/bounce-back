@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bgiaogxbvwroo"]
+
+[ext_resource type="Texture2D" uid="uid://0hbxs733or46" path="res://TexturedGlassMaterialPack/textured_glass_materal_pack/materials/voronoi_normal.png" id="1_u48rg"]
+
+[resource]
+albedo_color = Color(1, 1, 1, 0)
+metallic = 0.6
+metallic_specular = 0.2
+roughness = 0.5
+normal_enabled = true
+normal_texture = ExtResource("1_u48rg")
+refraction_enabled = true
+uv1_scale = Vector3(2.82, 2.82, 2.82)
+uv1_offset = Vector3(0.835, 0, 0)

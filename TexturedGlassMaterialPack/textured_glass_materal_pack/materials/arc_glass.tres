@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://da5di225v33in"]
+
+[resource]
+albedo_color = Color(1, 1, 1, 0)
+roughness = 0.25
+normal_enabled = true
+refraction_enabled = true

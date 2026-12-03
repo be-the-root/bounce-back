@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.godot/
+*.exr
+*.blend
+*.blend.import
+*.fbx
+*.fbx.import
+*.glb
+*.glb.import
+*.gltf
+*.gltf.import
+*.obj
+*.obj.import
+*.png
+*.png.import
+*.jpg
+*.jpg.import
+*.jpeg
+*.tga
+*.wav
+*.ogg
+*.mp3
+*.import

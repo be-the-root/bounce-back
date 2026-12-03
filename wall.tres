@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://con7qky35wq25"]
+
+[ext_resource type="Texture2D" uid="uid://c1ep773h6bpiy" path="res://textures/concrete_wall_001_diff_1k.jpg" id="1_muubj"]
+[ext_resource type="Texture2D" uid="uid://cp74cq1m6sfpb" path="res://textures/concrete_wall_001_rough_1k.jpg" id="2_5h566"]
+
+[resource]
+albedo_color = Color(0.42503592, 0.24047899, 0.23208895, 0.8156863)
+albedo_texture = ExtResource("1_muubj")
+albedo_texture_force_srgb = true
+metallic = 0.14
+metallic_specular = 0.0
+roughness_texture = ExtResource("2_5h566")
+normal_enabled = true
+normal_scale = 16.0
+uv1_scale = Vector3(56.225, 56.225, 56.225)
+uv1_offset = Vector3(2.635, 0, 0)

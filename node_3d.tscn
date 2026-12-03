@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cuntb3d3fg81j"]
+
+[ext_resource type="PackedScene" uid="uid://dvj608vp0qeaj" path="res://assets/house2.tscn" id="1_a202f"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_noarx"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_a0tk4"]
+sky_material = SubResource("ProceduralSkyMaterial_noarx")
+
+[sub_resource type="Environment" id="Environment_r3fl7"]
+background_mode = 2
+sky = SubResource("Sky_a0tk4")
+ambient_light_sky_contribution = 0.16
+ambient_light_energy = 16.0
+tonemap_exposure = 2.08
+ssr_enabled = true
+ssr_max_steps = 67
+ssao_enabled = true
+ssao_radius = 16.0
+ssao_intensity = 9.05
+glow_enabled = true
+glow_intensity = 0.07
+glow_bloom = 1.0
+glow_hdr_threshold = 4.0
+fog_enabled = true
+fog_light_color = Color(0.34055346, 0.37069863, 0.41759995, 1)
+fog_light_energy = 0.21
+fog_sun_scatter = 4.6
+fog_density = 0.04
+fog_aerial_perspective = 1.0
+fog_sky_affect = 0.91
+adjustment_enabled = true
+adjustment_brightness = 1.16
+adjustment_contrast = 1.125
+adjustment_saturation = 1.15
+
+[node name="main" type="Node3D" unique_id=795367338]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2096855824]
+environment = SubResource("Environment_r3fl7")
+
+[node name="house" parent="." unique_id=1385676388 instance=ExtResource("1_a202f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.59247, 35.892044, 13.597677)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1507132227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.64455, 24.989464, 0)
