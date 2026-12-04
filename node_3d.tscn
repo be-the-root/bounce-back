@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://cuntb3d3fg81j"]
 
 [ext_resource type="PackedScene" uid="uid://dvj608vp0qeaj" path="res://assets/house2.tscn" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://cb8yxcn7vcvrj" path="res://scene/window_full.tscn" id="2_noarx"]
+[ext_resource type="PackedScene" uid="uid://dd7a8d4e6uaqt" path="res://modern_interior_pack/modern_interior/sofa/sofa.glb" id="3_i5arm"]
+[ext_resource type="PackedScene" uid="uid://e0p0803hw7u4" path="res://modern_interior_pack/modern_interior/tv/tv.glb" id="4_wc5p8"]
+[ext_resource type="PackedScene" uid="uid://daxc5a8q3lnf0" path="res://modern_interior_pack/modern_interior/tv_stand/tv_stand.glb" id="5_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://c4rt7u7epuc4" path="res://assets/window_small.tscn" id="6_4arys"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_noarx"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -19,22 +24,18 @@ ssr_enabled = true
 ssr_max_steps = 67
 ssao_enabled = true
 ssao_radius = 16.0
-ssao_intensity = 9.05
+ssao_intensity = 10.2
 glow_enabled = true
 glow_intensity = 0.07
 glow_bloom = 1.0
 glow_hdr_threshold = 4.0
 fog_enabled = true
-fog_light_color = Color(0.34055346, 0.37069863, 0.41759995, 1)
-fog_light_energy = 0.21
-fog_sun_scatter = 4.6
-fog_density = 0.04
+fog_light_color = Color(0.2509804, 0.2509804, 0.2509804, 1)
+fog_light_energy = 0.36
+fog_sun_scatter = 0.67
 fog_aerial_perspective = 1.0
 fog_sky_affect = 0.91
 adjustment_enabled = true
-adjustment_brightness = 1.16
-adjustment_contrast = 1.125
-adjustment_saturation = 1.15
 
 [node name="main" type="Node3D" unique_id=795367338]
 
@@ -45,4 +46,29 @@ environment = SubResource("Environment_r3fl7")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.59247, 35.892044, 13.597677)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1507132227]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.64455, 24.989464, 0)
+transform = Transform3D(-0.726776, 0.61350495, 0.30888233, -0.012654234, 0.43765703, -0.899053, -0.686758, -0.6573188, -0.3103152, 99.97599, 35.63048, 11.193343)
+omni_range = 8.223666
+
+[node name="window_full" parent="." unique_id=757374596 instance=ExtResource("2_noarx")]
+transform = Transform3D(-0.010473311, 0, -0.9941778, 0, 2.4429262, 0, 2.3256843, 0, -0.0044771046, 95.912445, 32.24545, 7.618357)
+
+[node name="window_full2" parent="." unique_id=1467288918 instance=ExtResource("2_noarx")]
+transform = Transform3D(-0.010473311, 0, -0.9941778, 0, 2.4429262, 0, 2.3256843, 0, -0.004477105, 95.912445, 32.24545, 12.12059)
+
+[node name="window_full3" parent="." unique_id=1419436078 instance=ExtResource("2_noarx")]
+transform = Transform3D(-2.3256552, 0, 0.006688038, 0, 2.4429262, 0, -0.015645355, 0, -0.9941654, 102.1951, 32.24545, 26.01566)
+
+[node name="window_full4" parent="." unique_id=316553822 instance=ExtResource("2_noarx")]
+transform = Transform3D(-2.3256552, 0, 0.006688038, 0, 2.4429262, 0, -0.015645355, 0, -0.9941654, 106.632675, 32.24545, 26.01566)
+
+[node name="sofa" parent="." unique_id=36149583 instance=ExtResource("3_i5arm")]
+transform = Transform3D(-3.5034943, 0, 0.10273237, 0, 3.505, 0, -0.10273237, 0, -3.5034943, 82.539215, 32.443085, 3.7122698)
+
+[node name="tv" parent="." unique_id=310364644 instance=ExtResource("4_wc5p8")]
+transform = Transform3D(4.855, 0, 0, 0, 4.855, 0, 0, 0, 4.855, 83.49087, 35.95312, -7.3854575)
+
+[node name="tv_stand" parent="." unique_id=1048210572 instance=ExtResource("5_jsk3o")]
+transform = Transform3D(2.91, 0, 0, 0, 2.91, 0, 0, 0, 2.91, 84.128426, 32.270374, -6.3015895)
+
+[node name="window_small" parent="." unique_id=543292973 instance=ExtResource("6_4arys")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78.52622, 33.959682, -7.4508066)

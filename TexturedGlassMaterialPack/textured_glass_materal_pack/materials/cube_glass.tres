@@ -1,10 +1,12 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://ckubmuoxrbpb7"]
 
-[ext_resource type="Texture2D" uid="uid://nw5ynebes15t" path="res://textured_glass_materal_pack/materials/cube_normal.png" id="1_i6t2l"]
+[ext_resource type="Texture2D" uid="uid://dtemji185lx44" path="res://TexturedGlassMaterialPack/textured_glass_materal_pack/materials/cube_normal.png" id="1_kyark"]
 
 [resource]
 albedo_color = Color(1, 1, 1, 0)
-roughness = 0.25
+metallic = 0.76
+metallic_specular = 0.55
+roughness = 0.0
 normal_enabled = true
-normal_texture = ExtResource("1_i6t2l")
+normal_texture = ExtResource("1_kyark")
 refraction_enabled = true
