@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://cuntb3d3fg81j"]
 
 [ext_resource type="PackedScene" uid="uid://dvj608vp0qeaj" path="res://assets/house2.tscn" id="1_a202f"]
-[ext_resource type="PackedScene" uid="uid://cb8yxcn7vcvrj" path="res://scene/window_full.tscn" id="2_noarx"]
-[ext_resource type="PackedScene" uid="uid://dd7a8d4e6uaqt" path="res://modern_interior_pack/modern_interior/sofa/sofa.glb" id="3_i5arm"]
+[ext_resource type="PackedScene" uid="uid://cb8yxcn7vcvrj" path="res://assets/window_full.tscn" id="2_noarx"]
+[ext_resource type="PackedScene" uid="uid://dl63y8k130wbu" path="res://scene/sofa.tscn" id="3_i5arm"]
 [ext_resource type="PackedScene" uid="uid://e0p0803hw7u4" path="res://modern_interior_pack/modern_interior/tv/tv.glb" id="4_wc5p8"]
-[ext_resource type="PackedScene" uid="uid://daxc5a8q3lnf0" path="res://modern_interior_pack/modern_interior/tv_stand/tv_stand.glb" id="5_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://ci6ofu2x14u7l" path="res://scene/tv_stand.tscn" id="5_wc5p8"]
 [ext_resource type="PackedScene" uid="uid://c4rt7u7epuc4" path="res://assets/window_small.tscn" id="6_4arys"]
+[ext_resource type="PackedScene" uid="uid://cgbtxkp8yx3lw" path="res://assets/lantern_chandelier_01_1k.blend" id="7_wc5p8"]
+[ext_resource type="PackedScene" uid="uid://be7brgf6qntap" path="res://assets/coffee_table.tscn" id="8_4arys"]
+[ext_resource type="PackedScene" uid="uid://d06b4etdh5lys" path="res://modern_interior_pack/modern_interior/book/book.glb" id="9_6iypd"]
+[ext_resource type="PackedScene" uid="uid://twwj0icsab87" path="res://modern_interior_pack/modern_interior/vase_1/vase_1.glb" id="10_6iypd"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_noarx"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -13,29 +17,42 @@ ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
 [sub_resource type="Sky" id="Sky_a0tk4"]
 sky_material = SubResource("ProceduralSkyMaterial_noarx")
+process_mode = 1
+radiance_size = 2
 
 [sub_resource type="Environment" id="Environment_r3fl7"]
 background_mode = 2
+background_energy_multiplier = 0.0
 sky = SubResource("Sky_a0tk4")
-ambient_light_sky_contribution = 0.16
-ambient_light_energy = 16.0
+ambient_light_source = 2
+ambient_light_color = Color(0.17318389, 0.13814196, 0.118457206, 0.49019608)
+ambient_light_energy = 1.15
+reflected_light_source = 2
+tonemap_mode = 3
 tonemap_exposure = 2.08
 ssr_enabled = true
 ssr_max_steps = 67
+ssr_fade_in = 0.40981194
+ssr_fade_out = 2.4622874
+ssr_depth_tolerance = 29.61
 ssao_enabled = true
-ssao_radius = 16.0
-ssao_intensity = 10.2
+ssao_radius = 0.01
+ssao_intensity = 8.75
 glow_enabled = true
-glow_intensity = 0.07
-glow_bloom = 1.0
+glow_intensity = 1.43
+glow_bloom = 0.6
 glow_hdr_threshold = 4.0
+glow_hdr_luminance_cap = 14.45
 fog_enabled = true
 fog_light_color = Color(0.2509804, 0.2509804, 0.2509804, 1)
 fog_light_energy = 0.36
-fog_sun_scatter = 0.67
+fog_sun_scatter = 1.0
+fog_density = 0.0091
 fog_aerial_perspective = 1.0
 fog_sky_affect = 0.91
+fog_height = 0.75
 adjustment_enabled = true
+adjustment_saturation = 0.88
 
 [node name="main" type="Node3D" unique_id=795367338]
 
@@ -46,8 +63,9 @@ environment = SubResource("Environment_r3fl7")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.59247, 35.892044, 13.597677)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1507132227]
-transform = Transform3D(-0.726776, 0.61350495, 0.30888233, -0.012654234, 0.43765703, -0.899053, -0.686758, -0.6573188, -0.3103152, 99.97599, 35.63048, 11.193343)
-omni_range = 8.223666
+transform = Transform3D(-0.726776, 0.61350495, 0.30888233, -0.012654234, 0.43765703, -0.899053, -0.686758, -0.6573188, -0.3103152, 83.745155, 36.497143, -0.14337611)
+omni_range = 2.125
+omni_attenuation = -9.513
 
 [node name="window_full" parent="." unique_id=757374596 instance=ExtResource("2_noarx")]
 transform = Transform3D(-0.010473311, 0, -0.9941778, 0, 2.4429262, 0, 2.3256843, 0, -0.0044771046, 95.912445, 32.24545, 7.618357)
@@ -62,13 +80,45 @@ transform = Transform3D(-2.3256552, 0, 0.006688038, 0, 2.4429262, 0, -0.01564535
 transform = Transform3D(-2.3256552, 0, 0.006688038, 0, 2.4429262, 0, -0.015645355, 0, -0.9941654, 106.632675, 32.24545, 26.01566)
 
 [node name="sofa" parent="." unique_id=36149583 instance=ExtResource("3_i5arm")]
-transform = Transform3D(-3.5034943, 0, 0.10273237, 0, 3.505, 0, -0.10273237, 0, -3.5034943, 82.539215, 32.443085, 3.7122698)
+transform = Transform3D(-3.5034943, 0, 0.10273237, 0, 3.505, 0, -0.10273237, 0, -3.5034943, 83.0432, 32.443085, 3.7122698)
 
 [node name="tv" parent="." unique_id=310364644 instance=ExtResource("4_wc5p8")]
 transform = Transform3D(4.855, 0, 0, 0, 4.855, 0, 0, 0, 4.855, 83.49087, 35.95312, -7.3854575)
 
-[node name="tv_stand" parent="." unique_id=1048210572 instance=ExtResource("5_jsk3o")]
+[node name="tv_stand" parent="." unique_id=1048210572 instance=ExtResource("5_wc5p8")]
 transform = Transform3D(2.91, 0, 0, 0, 2.91, 0, 0, 0, 2.91, 84.128426, 32.270374, -6.3015895)
 
 [node name="window_small" parent="." unique_id=543292973 instance=ExtResource("6_4arys")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78.52622, 33.959682, -7.4508066)
+transform = Transform3D(2.33021, 0, 0, 0, 1.3324999, 0, 0, 0, 1.025, 77.35249, 34.047165, -7.565196)
+
+[node name="window_small2" parent="." unique_id=1662865032 instance=ExtResource("6_4arys")]
+transform = Transform3D(2.33021, 0, 0, 0, 1.3324999, 0, 0, 0, 1.025, 90.27769, 34.047165, -7.723703)
+
+[node name="lantern_chandelier_01_1k" parent="." unique_id=1559850616 instance=ExtResource("7_wc5p8")]
+transform = Transform3D(2.425, 0, 0, 0, 2.425, 0, 0, 0, 2.425, 83.812164, 39.509666, -0.14034939)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=983755919]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 83.72794, 37, -0.18375874)
+light_color = Color(1, 0.84833336, 0.65, 1)
+light_energy = 0.463
+light_indirect_energy = 16.0
+light_volumetric_fog_energy = 10.755
+light_size = 2.555
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_normal_bias = 3.84
+shadow_transmittance_bias = 3.479
+shadow_blur = 10.0
+spot_range = 434.032
+spot_attenuation = 1.15
+spot_angle = 82.14
+spot_angle_attenuation = 0.43527538
+
+[node name="coffee_table2" parent="." unique_id=1369090273 instance=ExtResource("8_4arys")]
+transform = Transform3D(3.83, 0, 0, 0, 3.83, 0, 0, 0, 3.83, 83.42747, 32.23862, -1.7106094)
+
+[node name="book2" parent="." unique_id=727054638 instance=ExtResource("9_6iypd")]
+transform = Transform3D(2.1842797, 0, -4.368232, 0, 14.106, 0, 3.8827758, 0, 2.457376, 84.33106, 33.62153, -1)
+
+[node name="vase_1" parent="." unique_id=2065254207 instance=ExtResource("10_6iypd")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 82.92345, 33.639217, -0.52033603)
